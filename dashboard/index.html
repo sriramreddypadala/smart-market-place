@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartMarket · Algorithm Lab Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       SIDEBAR NAVIGATION
+  ══════════════════════════════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+
+      <!-- Brand -->
+      <div class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="10" fill="url(#brandGrad)"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#6366f1"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+            <path d="M8 22 L12 10 L16 18 L20 13 L24 22" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <circle cx="16" cy="10" r="2.5" fill="white" opacity="0.9"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SmartMarket</span>
+          <span class="brand-sub">Algorithm Lab</span>
+        </div>
+      </div>
+
+      <!-- Session Badge -->
+      <div class="session-badge">
+        <div class="session-badge-dot"></div>
+        <div>
+          <div class="session-badge-title">Session 1</div>
+          <div class="session-badge-status">Baseline · Complete</div>
+        </div>
+      </div>
+
+      <!-- Nav -->
+      <nav class="nav">
+        <div class="nav-section-label">Analytics</div>
+        <a class="nav-item active" href="#overview" data-section="overview">
+          <span class="nav-icon">
+            <svg viewBox="0 0 20 20"><rect x="2" y="2" width="7" height="7" rx="2"/><rect x="11" y="2" width="7" height="7" rx="2"/><rect x="2" y="11" width="7" height="7" rx="2"/><rect x="11" y="11" width="7" height="7" rx="2"/></svg>
+          </span>
+          <span>Overview</span>
+        </a>
+        <a class="nav-item" href="#performance" data-section="performance">
+          <span class="nav-icon">
+            <svg viewBox="0 0 20 20"><path d="M3 15 V8 M7 15 V3 M11 15 V10 M15 15 V5"/></svg>
+          </span>
+          <span>Performance</span>
+        </a>
+        <a class="nav-item" href="#products" data-section="products">
+          <span class="nav-icon">
+            <svg viewBox="0 0 20 20"><path d="M3 6h14l-1.5 9H4.5L3 6z"/><path d="M6 6 L8 3 L12 3 L14 6"/></svg>
+          </span>
+          <span>Products</span>
+        </a>
+        <a class="nav-item" href="#algorithm" data-section="algorithm">
+          <span class="nav-icon">
+            <svg viewBox="0 0 20 20"><path d="M4 5h12M4 10h8M4 15h10"/><circle cx="16" cy="10" r="2"/></svg>
+          </span>
+          <span>Algorithm</span>
+        </a>
+
+        <div class="nav-section-label" style="margin-top:16px">Experiment</div>
+        <a class="nav-item" href="#results" data-section="results">
+          <span class="nav-icon">
+            <svg viewBox="0 0 20 20"><path d="M4 3h12v14H4z"/><path d="M7 7h6M7 10h6M7 13h4"/></svg>
+          </span>
+          <span>Results Table</span>
+        </a>
+        <a class="nav-item" href="#complexity" data-section="complexity">
+          <span class="nav-icon">
+            <svg viewBox="0 0 20 20"><path d="M3 15 Q7 4 10 10 Q13 16 17 5"/></svg>
+          </span>
+          <span>Complexity</span>
+        </a>
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="sidebar-footer">
+        <div class="footer-row">
+          <div class="footer-avatar">KL</div>
+          <div>
+            <div class="footer-name">KLU · CO1</div>
+            <div class="footer-role">Algorithms Lab</div>
+          </div>
+        </div>
+        <div class="footer-tech">Python 3.13 · Standard Library only</div>
+      </div>
+    </div>
+
+    <!-- Mobile toggle -->
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+      <svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+    </button>
+  </aside>
+
+  <!-- ══════════════════════════════════
+       MAIN CONTENT
+  ══════════════════════════════════ -->
+  <div class="layout">
+    <main class="main">
+
+      <!-- TOP BAR -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+          </button>
+          <div>
+            <div class="topbar-eyebrow">Session 1 · Linear Search · RAM / EM / Cache-Oblivious Models</div>
+            <h1 class="topbar-title">Search Performance Dashboard</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="chip chip-green">
+            <span class="chip-dot"></span>
+            All 30 tests passed
+          </div>
+          <div class="chip">
+            <svg viewBox="0 0 16 16"><path d="M8 2v6l4 2"/><circle cx="8" cy="8" r="6"/></svg>
+            200 trials
+          </div>
+          <button class="btn-refresh" id="refreshBtn" title="Reload from CSV">
+            <svg viewBox="0 0 20 20"><path d="M17 10a7 7 0 1 0-2.1 5M17 4v6h-6"/></svg>
+            Refresh
+          </button>
+        </div>
+      </header>
+
+      <div class="page-content">
+
+        <!-- ── SECTION: OVERVIEW ─────────────────── -->
+        <section id="overview" class="page-section">
+
+          <!-- KPI Cards -->
+          <div class="kpi-row">
+            <article class="kpi-card" data-animate>
+              <div class="kpi-header">
+                <div class="kpi-icon kpi-icon--violet">
+                  <svg viewBox="0 0 20 20"><path d="M3 6h14l-1.5 9H4.5L3 6z"/><path d="M6 6 L8 3 L12 3 L14 6"/></svg>
+                </div>
+                <div class="kpi-trend kpi-trend--up">O(n)</div>
+              </div>
+              <div class="kpi-value" id="kpi-products">1,000</div>
+              <div class="kpi-label">Largest Dataset</div>
+              <div class="kpi-sub">products scanned linearly</div>
+            </article>
+
+            <article class="kpi-card" data-animate>
+              <div class="kpi-header">
+                <div class="kpi-icon kpi-icon--blue">
+                  <svg viewBox="0 0 20 20"><path d="M10 2v9l5 3"/><circle cx="10" cy="10" r="8"/></svg>
+                </div>
+                <div class="kpi-trend">μs</div>
+              </div>
+              <div class="kpi-value" id="kpi-time">208.7</div>
+              <div class="kpi-label">Median Search Time</div>
+              <div class="kpi-sub">at n = 1,000 products</div>
+            </article>
+
+            <article class="kpi-card" data-animate>
+              <div class="kpi-header">
+                <div class="kpi-icon kpi-icon--amber">
+                  <svg viewBox="0 0 20 20"><path d="M4 15 V8 M8 15 V4 M12 15 V10 M16 15 V6"/></svg>
+                </div>
+                <div class="kpi-trend">exact</div>
+              </div>
+              <div class="kpi-value" id="kpi-comparisons">1,563</div>
+              <div class="kpi-label">Total Comparisons</div>
+              <div class="kpi-sub">short-circuit counted</div>
+            </article>
+
+            <article class="kpi-card" data-animate>
+              <div class="kpi-header">
+                <div class="kpi-icon kpi-icon--green">
+                  <svg viewBox="0 0 20 20"><path d="M4 10l4 4 8-8"/></svg>
+                </div>
+                <div class="kpi-trend kpi-trend--up">✓</div>
+              </div>
+              <div class="kpi-value">100%</div>
+              <div class="kpi-label">Oracle Agreement</div>
+              <div class="kpi-sub">3 / 3 datasets verified</div>
+            </article>
+
+            <article class="kpi-card" data-animate>
+              <div class="kpi-header">
+                <div class="kpi-icon kpi-icon--rose">
+                  <svg viewBox="0 0 20 20"><rect x="2" y="6" width="16" height="3" rx="1"/><rect x="2" y="11" width="16" height="3" rx="1"/></svg>
+                </div>
+                <div class="kpi-trend">ceil(n/B)</div>
+              </div>
+              <div class="kpi-value">250</div>
+              <div class="kpi-label">Block I/O Reads</div>
+              <div class="kpi-sub">at n=1000, B=4</div>
+            </article>
+          </div>
+
+          <!-- Charts Row -->
+          <div class="charts-row">
+
+            <!-- Time Line Chart -->
+            <div class="panel panel--large" data-animate>
+              <div class="panel-head">
+                <div>
+                  <span class="panel-eyebrow measured-label">MEASURED</span>
+                  <h2 class="panel-title">Search Time vs Dataset Size</h2>
+                </div>
+                <div class="panel-controls">
+                  <div class="legend-pill"><span style="background:#6366f1"></span>Median</div>
+                  <div class="legend-pill"><span style="background:#a5b4fc" ></span>Min</div>
+                </div>
+              </div>
+              <div class="chart-area">
+                <svg id="timeChart" class="svg-chart" viewBox="0 0 760 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Search time line chart"></svg>
+              </div>
+            </div>
+
+            <!-- Correctness Ring -->
+            <div class="panel panel--small" data-animate>
+              <div class="panel-head">
+                <div>
+                  <span class="panel-eyebrow validated-label">VALIDATED</span>
+                  <h2 class="panel-title">Correctness</h2>
+                </div>
+              </div>
+              <div class="ring-wrap">
+                <div class="ring-outer">
+                  <svg viewBox="0 0 120 120" class="ring-svg">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#f0fdf4" stroke-width="12"/>
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#22c55e" stroke-width="12"
+                      stroke-dasharray="314" stroke-dashoffset="0"
+                      stroke-linecap="round" transform="rotate(-90 60 60)"
+                      class="ring-arc"/>
+                  </svg>
+                  <div class="ring-label">
+                    <strong>100%</strong>
+                    <span>passed</span>
+                  </div>
+                </div>
+              </div>
+              <div class="check-items">
+                <div class="check-item">
+                  <div class="check-badge">✓</div>
+                  <div>
+                    <div class="check-title">Oracle match</div>
+                    <div class="check-sub">3 / 3 datasets</div>
+                  </div>
+                </div>
+                <div class="check-item">
+                  <div class="check-badge">✓</div>
+                  <div>
+                    <div class="check-title">Block scan match</div>
+                    <div class="check-sub">3 / 3 datasets</div>
+                  </div>
+                </div>
+                <div class="check-item">
+                  <div class="check-badge">✓</div>
+                  <div>
+                    <div class="check-title">30 unit tests</div>
+                    <div class="check-sub">all PASS</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ── SECTION: PERFORMANCE ──────────────── -->
+        <section id="performance" class="page-section">
+          <div class="section-heading">
+            <h2>Performance Analysis</h2>
+            <p>MEASURED timings + COUNTED operations across 3 dataset scales</p>
+          </div>
+
+          <div class="charts-row">
+            <!-- Comparisons Bar Chart -->
+            <div class="panel panel--large" data-animate>
+              <div class="panel-head">
+                <div>
+                  <span class="panel-eyebrow counted-label">COUNTED</span>
+                  <h2 class="panel-title">Comparisons by Dataset Size</h2>
+                </div>
+              </div>
+              <div class="bar-chart-area" id="barChart"></div>
+            </div>
+
+            <!-- Block I/O Panel -->
+            <div class="panel panel--small" data-animate>
+              <div class="panel-head">
+                <div>
+                  <span class="panel-eyebrow simulated-label">SIMULATED</span>
+                  <h2 class="panel-title">Block I/O Reads</h2>
+                </div>
+              </div>
+              <div class="io-info">
+                <div class="io-info-row">
+                  <span>Block size (B)</span>
+                  <strong class="mono">4</strong>
+                </div>
+                <div class="io-info-row">
+                  <span>Formula</span>
+                  <strong class="mono">⌈n / B⌉</strong>
+                </div>
+              </div>
+              <div class="io-bars" id="ioBars"></div>
+            </div>
+          </div>
+
+          <!-- Comparison Breakdown -->
+          <div class="panel" style="margin-top:16px" data-animate>
+            <div class="panel-head">
+              <div>
+                <span class="panel-eyebrow counted-label">COUNTED</span>
+                <h2 class="panel-title">Short-Circuit Comparison Breakdown</h2>
+              </div>
+              <div class="legend-pill"><span style="background:#6366f1"></span>Category</div>
+            </div>
+            <div id="breakdownChart" class="breakdown-area"></div>
+          </div>
+        </section>
+
+        <!-- ── SECTION: PRODUCTS ─────────────────── -->
+        <section id="products" class="page-section">
+          <div class="section-heading">
+            <h2>Product Catalogue · Fixture 20</h2>
+            <p>Fixed 20-product fixture with deliberate boundary traps for correctness testing</p>
+          </div>
+
+          <!-- Query Info -->
+          <div class="query-pill" data-animate>
+            <span class="query-label">Active Query</span>
+            <code>category == "Laptop"</code>
+            <span class="query-op">AND</span>
+            <code>price ≤ 60,000</code>
+            <span class="query-op">AND</span>
+            <code>stock &gt; 0</code>
+            <span class="query-result">→ 10 matches</span>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="product-grid" id="productGrid" data-animate></div>
+        </section>
+
+        <!-- ── SECTION: ALGORITHM ────────────────── -->
+        <section id="algorithm" class="page-section">
+          <div class="section-heading">
+            <h2>Algorithm & Complexity Models</h2>
+            <p>Four models of computation — RAM, External Memory, Cache-Oblivious, and PRAM</p>
+          </div>
+
+          <div class="algo-grid" data-animate>
+
+            <div class="algo-card algo-card--primary">
+              <div class="algo-card-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 20V4M20 4v16M4 12h16"/></svg>
+              </div>
+              <div class="algo-card-label">RAM MODEL</div>
+              <div class="algo-card-title">O(n) Linear Scan</div>
+              <p class="algo-card-desc">Every record is examined once regardless of matches. Best = worst = Θ(n). No data-movement assumptions.</p>
+              <div class="complexity-badge">Time: Θ(n) · Space: O(k)</div>
+            </div>
+
+            <div class="algo-card">
+              <div class="algo-card-icon">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>
+              </div>
+              <div class="algo-card-label">EXTERNAL MEMORY</div>
+              <div class="algo-card-title">Block Transfer Model</div>
+              <p class="algo-card-desc">Data moves in blocks of B records. Scan cost = ⌈n/B⌉ I/Os. With B=4 and n=1000: 250 block reads.</p>
+              <div class="complexity-badge">I/Os: ⌈n/B⌉</div>
+            </div>
+
+            <div class="algo-card">
+              <div class="algo-card-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.5 2 12s4.5 9 10 9 10-4 10-9M18 3l-3 3 3 3"/></svg>
+              </div>
+              <div class="algo-card-label">CACHE-OBLIVIOUS</div>
+              <div class="algo-card-title">Auto-tuned Locality</div>
+              <p class="algo-card-desc">Sequential scan is I/O-efficient for <em>any</em> B and M. No block-size knowledge needed. Efficient at every memory hierarchy level.</p>
+              <div class="complexity-badge">O(n/B) — without knowing B</div>
+            </div>
+
+            <div class="algo-card">
+              <div class="algo-card-icon">
+                <svg viewBox="0 0 24 24"><circle cx="6" cy="8" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="12" cy="16" r="2"/><path d="M6 8v4M18 8v4M6 12l6 2M18 12l-6 2"/></svg>
+              </div>
+              <div class="algo-card-label">PRAM · WORK-SPAN</div>
+              <div class="algo-card-title">Parallel Analysis</div>
+              <p class="algo-card-desc">Checks are independent. Work T₁ = O(n). Span T∞ = O(log n) with parallel compaction. Parallelism = n / log n.</p>
+              <div class="complexity-badge">Work O(n) · Span O(log n)</div>
+            </div>
+
+          </div>
+
+          <!-- Pseudo-code -->
+          <div class="panel" style="margin-top:16px" data-animate>
+            <div class="panel-head">
+              <div>
+                <span class="panel-eyebrow">PSEUDOCODE</span>
+                <h2 class="panel-title">Linear Search with Short-Circuiting</h2>
+              </div>
+            </div>
+            <div class="code-block">
+              <div class="code-line"><span class="kw">function</span> <span class="fn">linear_search</span>(products, category, max_price, min_stock):</div>
+              <div class="code-line code-indent">results ← []</div>
+              <div class="code-line code-indent"><span class="kw">for each</span> p <span class="kw">in</span> products:  <span class="cmt">// n iterations — O(n)</span></div>
+              <div class="code-line code-indent code-indent"><span class="kw">if</span> p.category ≠ category: <span class="kw">continue</span>  <span class="cmt">// 1 comparison · short-circuit</span></div>
+              <div class="code-line code-indent code-indent"><span class="kw">if</span> p.price &gt; max_price: <span class="kw">continue</span>  <span class="cmt">// +1 comparison (only Laptops)</span></div>
+              <div class="code-line code-indent code-indent"><span class="kw">if</span> p.stock &gt; min_stock: results.append(p)  <span class="cmt">// +1 comparison (only cheap Laptops)</span></div>
+              <div class="code-line code-indent"><span class="kw">return</span> results</div>
+              <div class="code-divider"></div>
+              <div class="code-comment">// Short-circuit means comparisons/record ∈ {1, 2, 3}  →  total < 3n</div>
+              <div class="code-comment">// At n=1000: 1563 comparisons &lt; 3000 max · ratio ≈ 1.56 / record</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── SECTION: RESULTS ──────────────────── -->
+        <section id="results" class="page-section">
+          <div class="section-heading">
+            <h2>Experimental Results</h2>
+            <p>200 trials per size · median of wall-clock time (perf_counter)</p>
+          </div>
+
+          <div class="panel" data-animate>
+            <div class="panel-head">
+              <div>
+                <span class="panel-eyebrow">EXPERIMENT DATA</span>
+                <h2 class="panel-title">Full Results Table</h2>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <div class="chip chip-measured">MEASURED</div>
+                <div class="chip chip-counted">COUNTED</div>
+                <div class="chip chip-simulated">SIMULATED</div>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table" id="resultsTable">
+                <thead>
+                  <tr>
+                    <th>Dataset (n)</th>
+                    <th>Matches</th>
+                    <th>Examined</th>
+                    <th>Comparisons<span class="th-label">COUNTED</span></th>
+                    <th>Block Reads<span class="th-label">SIMULATED</span></th>
+                    <th>Median Time<span class="th-label">MEASURED</span></th>
+                    <th>Min Time<span class="th-label">MEASURED</span></th>
+                    <th>Oracle ✓</th>
+                  </tr>
+                </thead>
+                <tbody id="resultsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ── SECTION: COMPLEXITY ───────────────── -->
+        <section id="complexity" class="page-section">
+          <div class="section-heading">
+            <h2>Complexity & Theory</h2>
+            <p>Theoretical analysis vs. measured experiment</p>
+          </div>
+
+          <div class="panel" data-animate>
+            <div class="panel-head">
+              <div>
+                <span class="panel-eyebrow theoretical-label">THEORETICAL</span>
+                <h2 class="panel-title">O(n) Growth — Theory vs Experiment</h2>
+              </div>
+            </div>
+            <div class="chart-area">
+              <svg id="complexityChart" class="svg-chart" viewBox="0 0 760 300" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+          </div>
+
+          <!-- Viva Questions -->
+          <div class="panel" style="margin-top:16px" data-animate>
+            <div class="panel-head">
+              <div>
+                <span class="panel-eyebrow">VIVA PREP</span>
+                <h2 class="panel-title">Key Questions & Answers</h2>
+              </div>
+            </div>
+            <div class="viva-grid" id="vivaGrid"></div>
+          </div>
+        </section>
+
+      </div><!-- end page-content -->
+    </main>
+  </div><!-- end layout -->
+
+  <!-- Mobile overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
