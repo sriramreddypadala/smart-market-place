@@ -1,0 +1,5 @@
+n,resize_count,total_copies,amortised_copies,median_time_us,time_per_append_us
+16,4,15,0.9375,3.9,0.2437
+64,6,63,0.9844,10.1,0.1578
+256,8,255,0.9961,31.7,0.1238
+1024,10,1023,0.999,130.65,0.1276

@@ -1,0 +1,4 @@
+n,baseline_us,optimised_us,speedup,results_match
+1000,164.3,89.1,1.844,True
+5000,1100.6,582.9,1.888,True
+10000,2247.05,1821.25,1.234,True
