@@ -1,0 +1,4 @@
+n,total_states,total_transitions,build_ms,query_us,matches_found,matches_oracle
+20,440,732,0.42,9.58,14,True
+100,2643,4559,2.29,38.62,44,True
+300,8260,14252,9.04,104.33,109,True

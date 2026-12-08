@@ -1,0 +1,7 @@
+method,candidates_found,true_positives,precision,recall,verified_matches
+"MinHash+LSH(b=8,r=8)",3,3,1.0,0.6,3
+"MinHash+LSH(b=16,r=4)",5,5,1.0,1.0,5
+"MinHash+LSH(b=32,r=2)",9,5,0.556,1.0,5
+SimHash(hamming<=6),1,1,1.0,0.2,1
+SimHash(hamming<=10),3,3,1.0,0.6,3
+SimHash(hamming<=14),5,5,1.0,1.0,5

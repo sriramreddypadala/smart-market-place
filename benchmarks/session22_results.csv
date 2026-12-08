@@ -1,0 +1,5 @@
+index,ef_search,build_ms,query_us,recall_at_10,sim_disk_pages,vector_mem_kb
+HNSW(M=8),10,917.18,664.07,0.873,69.9,50.0
+HNSW(M=8),20,917.18,989.45,0.96,84.7,50.0
+HNSW(M=8),40,917.18,1302.08,0.98,94.8,50.0
+HNSW(M=8),80,917.18,1725.22,1.0,99.4,50.0

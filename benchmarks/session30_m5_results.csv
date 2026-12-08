@@ -1,0 +1,2 @@
+total_input_events,accepted,duplicates_dropped,late_dropped,lifetime_users_hll,recent_users_hll,p95_latency_ms,top_recent_query,drift_triggered_at,state_bytes,elapsed_ms
+3090,3000,50,40,491,252,101.31,headphones,1526,41106,111.73

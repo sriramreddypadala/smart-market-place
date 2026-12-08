@@ -1,0 +1,7 @@
+family,tables,avg_candidates,recall_at_10,query_us
+RandomHyperplane(Cosine),4,64.4,0.307,506.07
+p-Stable(L2),4,76.9,0.273,480.39
+RandomHyperplane(Cosine),8,124.2,0.627,1220.19
+p-Stable(L2),8,127.9,0.44,914.47
+RandomHyperplane(Cosine),16,209.2,0.82,1534.53
+p-Stable(L2),16,220.3,0.72,1339.76

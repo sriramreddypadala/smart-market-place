@@ -1,0 +1,3 @@
+scenario,shards,failovers_triggered,matches_unsharded,mean_mrr_10,mean_ndcg_10
+3 Shards Healthy,3,0,True,0.778,0.759
+Shard-1 Primary Down (Failover),3,3,True,0.778,0.759

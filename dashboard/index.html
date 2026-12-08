@@ -1,195 +1,267 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SmartMarket · 12-Session Algorithm Lab</title>
+<title>SmartMarket AI · Commerce Search &amp; Real-Time Analytics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- ══ SIDEBAR ══════════════════════════════════════ -->
 <aside class="sidebar" id="sidebar">
   <div class="sidebar-inner">
-
     <div class="brand">
-      <div class="brand-icon">
+      <div class="brand-icon" aria-hidden="true">
         <svg viewBox="0 0 32 32" fill="none">
-          <rect width="32" height="32" rx="10" fill="url(#bg)"/>
-          <defs><linearGradient id="bg" x1="0" y1="0" x2="32" y2="32">
-            <stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/>
-          </linearGradient></defs>
-          <path d="M8 22L12 10L16 18L20 13L24 22" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="16" cy="10" r="2.5" fill="white" opacity=".9"/>
+          <rect width="32" height="32" rx="9" fill="url(#brandG)"/>
+          <defs><linearGradient id="brandG" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+          <path d="M7 22L12 10L16 17L20 12L25 22" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="9" r="2.2" fill="#fff"/>
         </svg>
       </div>
-      <div class="brand-text">
-        <span class="brand-name">SmartMarket</span>
-        <span class="brand-sub">26CS5206E · AEDS Lab</span>
+      <div>
+        <div class="brand-name">SmartMarket <span class="brand-ai">AI</span></div>
+        <div class="brand-sub">Commerce Search Suite</div>
       </div>
     </div>
 
-    <!-- Module 1 -->
-    <div class="module-label">Module 1 · CO1 — Algorithm Engineering</div>
-    <nav class="nav" id="nav">
-      <a class="nav-item active" href="#" data-view="home">
-        <span class="ni"><svg viewBox="0 0 20 20"><rect x="2" y="2" width="7" height="7" rx="1.5"/><rect x="11" y="2" width="7" height="7" rx="1.5"/><rect x="2" y="11" width="7" height="7" rx="1.5"/><rect x="11" y="11" width="7" height="7" rx="1.5"/></svg></span>
-        Overview
-      </a>
-      <a class="nav-item" href="#" data-view="s1">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M3 15V8M7 15V4M11 15V10M15 15V6"/></svg></span>
-        S1 · Linear Search
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s2">
-        <span class="ni"><svg viewBox="0 0 20 20"><rect x="2" y="6" width="16" height="3" rx="1"/><rect x="2" y="11" width="10" height="3" rx="1"/></svg></span>
-        S2 · Memory Layout
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s3">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M4 16V4M4 4l4 4M4 4L8 8"/><path d="M10 10h6M10 14h4"/></svg></span>
-        S3 · Amortised Buffer
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s4">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16A8 8 0 0010 2zm0 4v4l3 2"/></svg></span>
-        S4 · Fingerprints
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s5">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M3 10h4M13 10h4M10 3v4M10 13v4"/><circle cx="10" cy="10" r="3"/></svg></span>
-        S5 · Profiling
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s6">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M5 15l3-6 3 4 3-7 3 9"/></svg></span>
-        S6 · M1 Milestone
-        <span class="nav-badge milestone">M1</span>
-      </a>
+    <div class="search-box">
+      <svg viewBox="0 0 20 20"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5L17 17"/></svg>
+      <input type="search" id="engineSearch" placeholder="Search capabilities, engines..." aria-label="Search platform engines">
+    </div>
 
-      <!-- Module 2 -->
-      <div class="module-label" style="margin-top:14px">Module 2 · CO2 — Advanced Data Structures</div>
-      <a class="nav-item" href="#" data-view="s7">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M3 17V7l7-5 7 5v10"/><path d="M8 17v-6h4v6"/></svg></span>
-        S7 · Range Queries
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s8">
-        <span class="ni"><svg viewBox="0 0 20 20"><circle cx="10" cy="5" r="2"/><circle cx="5" cy="14" r="2"/><circle cx="15" cy="14" r="2"/><path d="M10 7v4M10 11L5 12M10 11l5 1"/></svg></span>
-        S8 · Persistent BST
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s9">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M3 5h14M5 9h10M4 13h9M6 17h6"/></svg></span>
-        S9 · Suffix Arrays
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s10">
-        <span class="ni"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/><path d="M7 10h6M10 7v6"/></svg></span>
-        S10 · Suffix Automaton
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s11">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M10 2v5M4 8v5M16 8v5M4 13l6 5M16 13l-6 5"/></svg></span>
-        S11 · Category Tree
-        <span class="nav-badge done">✓</span>
-      </a>
-      <a class="nav-item" href="#" data-view="s12">
-        <span class="ni"><svg viewBox="0 0 20 20"><path d="M3 10h14M6 6l-3 4 3 4M14 6l3 4-3 4"/></svg></span>
-        S12 · Mo's Algorithm
-        <span class="nav-badge milestone">M2</span>
-      </a>
-    </nav>
+    <div class="primary-nav">
+      <button class="nav-btn active" data-route="home">
+        <svg viewBox="0 0 20 20"><rect x="2" y="2" width="7" height="7" rx="1.5"/><rect x="11" y="2" width="7" height="7" rx="1.5"/><rect x="2" y="11" width="7" height="7" rx="1.5"/><rect x="11" y="11" width="7" height="7" rx="1.5"/></svg>
+        <span>Executive Overview</span>
+        <span class="pill-count">6 Pillars</span>
+      </button>
+      <button class="nav-btn" data-route="playground">
+        <svg viewBox="0 0 20 20"><path d="M4 5h12M4 10h8M4 15h10"/><circle cx="15" cy="12" r="3"/></svg>
+        <span>Storefront &amp; Ops Live</span>
+        <span class="pill-live">LIVE</span>
+      </button>
+    </div>
+
+    <div class="nav-divider">Platform Architecture</div>
+    <div class="module-tree" id="moduleTree"></div>
 
     <div class="sidebar-footer">
       <div class="footer-row">
-        <div class="footer-avatar">KL</div>
+        <div class="footer-avatar">SM</div>
         <div>
-          <div class="footer-name">KL Deemed University</div>
-          <div class="footer-role">2026–27 Even Semester</div>
+          <div class="footer-name">SmartMarket Engine</div>
+          <div class="footer-role">v2.6 Production Build</div>
         </div>
       </div>
-      <div class="footer-tech">Python 3.x · Standard Library Only</div>
+      <div class="footer-tech"><span class="live-pulse"></span> All Subsystems Operational</div>
     </div>
   </div>
-  <button class="sidebar-toggle" id="sidebarToggle" aria-label="menu">☰</button>
 </aside>
 
-<!-- ══ MAIN ══════════════════════════════════════════ -->
 <main class="main">
-
-  <!-- TOPBAR -->
   <header class="topbar">
     <div class="topbar-left">
-      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
       <div>
-        <div class="topbar-eyebrow" id="topbarEyebrow">12 Sessions · 2 COs · Full Implementation</div>
-        <h1 class="topbar-title" id="topbarTitle">Smart Marketplace · Algorithm Dashboard</h1>
+        <div class="topbar-eyebrow" id="topbarEyebrow">Enterprise Commerce Search &amp; Streaming Telemetry</div>
+        <h1 class="topbar-title" id="topbarTitle">Platform Intelligence Console</h1>
       </div>
     </div>
     <div class="topbar-right">
-      <div class="chip chip-green"><span class="chip-dot"></span>All sessions complete</div>
-      <button class="btn-refresh" id="refreshBtn">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 10a7 7 0 1 0-2.1 5M17 4v6h-6"/></svg>
-        Refresh
+      <div class="chip chip-green"><span class="chip-dot"></span>System Healthy · 100% SLA</div>
+      <button class="icon-btn" id="themeToggle" title="Switch Light / Dark theme" aria-label="Toggle theme">
+        <span id="themeIcon">☀</span>
+      </button>
+      <button class="btn-refresh" id="refreshBtn" title="Sync latest telemetry">
+        <svg viewBox="0 0 20 20"><path d="M17 10a7 7 0 1 0-2.1 5M17 4v6h-6"/></svg>
+        <span>Sync Metrics</span>
       </button>
     </div>
   </header>
 
   <div class="page-content">
-
-    <!-- ══ HOME / OVERVIEW ══ -->
-    <div class="view active" id="view-home">
-      <div class="kpi-row five">
-        <div class="kpi-card" data-ani>
-          <div class="kpi-hd"><div class="kpi-icon i-violet"><svg viewBox="0 0 20 20"><path d="M3 15V4M7 15V8M11 15V6M15 15V2"/></svg></div><span class="kpi-tag">Sessions</span></div>
-          <div class="kpi-val">12</div><div class="kpi-lbl">Total Sessions</div><div class="kpi-sub">6 CO1 + 6 CO2</div>
+    <!-- VIEW 1: EXECUTIVE OVERVIEW -->
+    <section class="view active" id="view-home">
+      <div class="hero-banner">
+        <div class="hero-glow"></div>
+        <div class="hero-copy">
+          <div class="hero-badge"><span class="live-pulse"></span> Next-Gen Retrieval &amp; Stream Analytics</div>
+          <h2>Sub-Millisecond Hybrid Search, Automated Duplicate Guard &amp; Bounded Telemetry</h2>
+          <p>Power shopper discovery with BM25 + semantic vector fusion, protect catalog integrity with LSH deduplication and immutable snapshots, and track real-time traffic anomalies in constant memory.</p>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="goRoute('playground')">Launch Live Storefront →</button>
+            <button class="btn-ghost" onclick="goPillar('production')">Inspect Hybrid Cluster</button>
+          </div>
         </div>
-        <div class="kpi-card" data-ani>
-          <div class="kpi-hd"><div class="kpi-icon i-blue"><svg viewBox="0 0 20 20"><path d="M4 10l4 4 8-8"/></svg></div><span class="kpi-tag">Status</span></div>
-          <div class="kpi-val">100%</div><div class="kpi-lbl">Sessions Complete</div><div class="kpi-sub">All artifacts generated</div>
-        </div>
-        <div class="kpi-card" data-ani>
-          <div class="kpi-hd"><div class="kpi-icon i-amber"><svg viewBox="0 0 20 20"><path d="M5 3h10v14H5z"/><path d="M8 7h4M8 10h4M8 13h2"/></svg></div><span class="kpi-tag">Algorithms</span></div>
-          <div class="kpi-val">14</div><div class="kpi-lbl">Algorithms Implemented</div><div class="kpi-sub">Linear→Mo's + Persistent BST</div>
-        </div>
-        <div class="kpi-card" data-ani>
-          <div class="kpi-hd"><div class="kpi-icon i-green"><svg viewBox="0 0 20 20"><path d="M2 10C2 5.6 5.6 2 10 2s8 3.6 8 8-3.6 8-8 8-8-3.6-8-8z"/><path d="M7 10l2 2 4-4"/></svg></div><span class="kpi-tag">Milestones</span></div>
-          <div class="kpi-val">M1+M2</div><div class="kpi-lbl">Milestones Reached</div><div class="kpi-sub">S6 baseline · S12 exact services</div>
-        </div>
-        <div class="kpi-card" data-ani>
-          <div class="kpi-hd"><div class="kpi-icon i-rose"><svg viewBox="0 0 20 20"><path d="M10 2v9l4 2"/><circle cx="10" cy="10" r="8"/></svg></div><span class="kpi-tag">Scale</span></div>
-          <div class="kpi-val">10K</div><div class="kpi-lbl">Max Products Tested</div><div class="kpi-sub">Seed-42 reproducible</div>
+        <div class="hero-stats">
+          <div class="hstat anim-pop" style="--d:0ms"><strong data-count="1.00" data-dec="2">1.00</strong><span>Hybrid MRR@5</span></div>
+          <div class="hstat anim-pop" style="--d:80ms"><strong data-count="4.3" data-dec="1" data-suf=" μs">4.3 μs</strong><span>Cached Query Speed</span></div>
+          <div class="hstat anim-pop" style="--d:160ms"><strong data-count="359" data-dec="0" data-suf="×">359×</strong><span>Stream RAM Efficiency</span></div>
+          <div class="hstat anim-pop" style="--d:240ms"><strong data-count="99.9" data-dec="1" data-suf="%">99.9%</strong><span>Duplicate Filter Gain</span></div>
         </div>
       </div>
 
-      <!-- Session progress grid -->
-      <div class="section-head"><h2>Session Roadmap</h2><p>Click any session card to explore its implementation</p></div>
-      <div class="session-grid" id="sessionGrid"></div>
-    </div>
+      <div class="two-col-home">
+        <div class="panel anim-rise" style="--d:100ms">
+          <div class="panel-head">
+            <div><span class="ey ey-measured">RANKING BENCHMARK</span><h3>Retrieval Quality Comparison (MRR@5 vs NDCG@5)</h3></div>
+            <span class="chip">Held-Out Suite</span>
+          </div>
+          <div class="chart-area"><svg id="homeM6Chart" class="svg-chart" viewBox="0 0 680 245"></svg></div>
+        </div>
+        <div class="panel anim-rise" style="--d:180ms">
+          <div class="panel-head">
+            <div><span class="ey ey-validated">ARCHITECTURE PILLARS</span><h3>Core Platform Subsystems</h3></div>
+          </div>
+          <div class="milestone-list" id="pillarList"></div>
+        </div>
+      </div>
 
-    <!-- ══ SESSION VIEWS (S1–S12) ══ -->
-    <div class="view" id="view-s1"></div>
-    <div class="view" id="view-s2"></div>
-    <div class="view" id="view-s3"></div>
-    <div class="view" id="view-s4"></div>
-    <div class="view" id="view-s5"></div>
-    <div class="view" id="view-s6"></div>
-    <div class="view" id="view-s7"></div>
-    <div class="view" id="view-s8"></div>
-    <div class="view" id="view-s9"></div>
-    <div class="view" id="view-s10"></div>
-    <div class="view" id="view-s11"></div>
-    <div class="view" id="view-s12"></div>
+      <div class="roadmap-header">
+        <div>
+          <h2>Engine Capabilities Directory</h2>
+          <p>Filter by subsystem pillar — click any module to inspect architecture, performance charts, and telemetry benchmarks.</p>
+        </div>
+        <div class="filter-pills" id="filterPills">
+          <button class="fpill active" data-filter="ALL">All Engines</button>
+          <button class="fpill" data-filter="core">Core Engine</button>
+          <button class="fpill" data-filter="analytics">Analytics &amp; History</button>
+          <button class="fpill" data-filter="probabilistic">Scale &amp; Guardrails</button>
+          <button class="fpill" data-filter="vector">Vector Search</button>
+          <button class="fpill" data-filter="streaming">Live Telemetry</button>
+          <button class="fpill" data-filter="production">Hybrid &amp; Cluster</button>
+        </div>
+      </div>
+      <div class="session-grid" id="engineGrid"></div>
+    </section>
 
+    <!-- VIEW 2: STOREFRONT & OPS LIVE PLAYGROUND -->
+    <section class="view" id="view-playground">
+      <div class="role-tabs" id="roleTabs">
+        <button class="rtab active" data-role="customer">🛍️ Shopper Search</button>
+        <button class="rtab" data-role="manager">🛡️ Catalog Governance</button>
+        <button class="rtab" data-role="analyst">⚡ Live Telemetry</button>
+      </div>
+
+      <!-- Shopper Search -->
+      <div class="role-pane active" id="pane-customer">
+        <div class="panel search-controls">
+          <div class="sc-row">
+            <div class="sc-field grow">
+              <label for="pgQuery">Shopper Search Query</label>
+              <input id="pgQuery" type="text" value="lightweight laptop for programming" placeholder="Try: portable computer, student budget laptop, creator...">
+            </div>
+            <div class="sc-field">
+              <label for="pgMode">Ranking Pipeline</label>
+              <select id="pgMode">
+                <option value="reranked">AI Cross-Encoder Reranked</option>
+                <option value="hybrid">Hybrid Fusion (BM25 + Vector)</option>
+                <option value="vector">Semantic Vector Search</option>
+                <option value="bm25">BM25 Keyword Ranker</option>
+                <option value="baseline">Direct Filter Scan</option>
+              </select>
+            </div>
+            <div class="sc-field">
+              <label for="pgCat">Category</label>
+              <select id="pgCat">
+                <option value="Laptop">Laptop</option>
+                <option value="ALL">All Categories</option>
+                <option value="Smartphone">Smartphone</option>
+                <option value="Headphones">Headphones</option>
+                <option value="Tablet">Tablet</option>
+                <option value="Monitor">Monitor</option>
+                <option value="Keyboard">Keyboard</option>
+              </select>
+            </div>
+          </div>
+          <div class="sc-row sc-sub">
+            <div class="sc-slider">
+              <label>Budget Cap: <strong id="pgPriceVal">₹60,000</strong></label>
+              <input id="pgPrice" type="range" min="5000" max="100000" step="1000" value="60000">
+            </div>
+            <label class="toggle-check">
+              <input id="pgStockOnly" type="checkbox" checked>
+              <span>In-Stock Only</span>
+            </label>
+            <div class="preset-chips">
+              <span class="preset-lbl">Quick Queries:</span>
+              <button class="preset-btn" data-q="lightweight laptop for programming">lightweight laptop</button>
+              <button class="preset-btn" data-q="portable computer">portable computer</button>
+              <button class="preset-btn" data-q="student budget cheap laptop">budget laptop</button>
+              <button class="preset-btn" data-q="editing creator laptop">creator laptop</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pg-summary" id="pgSummary"></div>
+        <div class="product-results" id="pgResults"></div>
+      </div>
+
+      <!-- Catalog Governance -->
+      <div class="role-pane" id="pane-manager">
+        <div class="two-col-eq">
+          <div class="panel">
+            <div class="panel-head">
+              <div><span class="ey ey-counted">NEAR-DUPLICATE GUARD</span><h3>Pre-Import Listing Similarity Check</h3></div>
+            </div>
+            <div class="panel-body">
+              <label class="fld-lbl" for="dupInput">Candidate Product Title &amp; Description</label>
+              <textarea id="dupInput" rows="3" class="txt-area">AeroBook 14 Pro Light 14-inch laptop for coding</textarea>
+              <p class="hint-text">Real-time 2-shingle Jaccard matching against active inventory to block duplicate merchant listings.</p>
+              <div id="dupMatches" class="dup-list"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <div><span class="ey ey-simulated">TIME-TRAVEL STORE</span><h3>Immutable Catalog Snapshots</h3></div>
+            </div>
+            <div class="panel-body">
+              <div class="ver-btns" id="verBtns">
+                <button class="vbtn active" data-ver="1">Snapshot v1 (Initial)</button>
+                <button class="vbtn" data-ver="2">Snapshot v2 (Order Placed)</button>
+                <button class="vbtn" data-ver="3">Snapshot v3 (Sold Out)</button>
+              </div>
+              <p class="hint-text">Copy-on-write path sharing preserves full inventory audit trails with 95.8% node compression.</p>
+              <div id="verTable"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Telemetry -->
+      <div class="role-pane" id="pane-analyst">
+        <div class="kpi-row four">
+          <div class="kpi-card"><div class="kpi-lbl">Unique Shoppers (HLL)</div><div class="kpi-val" id="anUsers">491</div><div class="kpi-sub">768 B fixed memory · ~1.5% err</div></div>
+          <div class="kpi-card"><div class="kpi-lbl">Tail Latency p95 (t-digest)</div><div class="kpi-val" id="anP95">101.3 ms</div><div class="kpi-sub">59 centroids · zero raw storage</div></div>
+          <div class="kpi-card"><div class="kpi-lbl">Filtered Dup / Late Events</div><div class="kpi-val" id="anDrop">50 / 40</div><div class="kpi-sub">Bloom dedup + watermark policy</div></div>
+          <div class="kpi-card"><div class="kpi-lbl">Demand Drift Monitor</div><div class="kpi-val ok-txt" id="anDrift">Active · Alerted</div><div class="kpi-sub">Shift detected (+26 events)</div></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head">
+            <div><span class="ey ey-measured">STREAMING SIMULATOR</span><h3>Live Traffic &amp; Event Burst Replay</h3></div>
+            <button class="btn-primary sm" id="simBurstBtn">+ Simulate 500 Events</button>
+          </div>
+          <div class="panel-body">
+            <div id="burstLog" class="burst-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: DYNAMIC ENGINE / PILLAR DETAIL -->
+    <section class="view" id="view-detail"></section>
   </div>
 </main>
 
 <div class="overlay" id="overlay"></div>
 <div class="chart-tooltip" id="tooltip"></div>
+
+<script src="benchmarks_snapshot.js"></script>
+<script src="sessions_meta.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

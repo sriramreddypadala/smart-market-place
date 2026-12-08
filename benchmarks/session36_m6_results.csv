@@ -1,0 +1,6 @@
+variant,mean_mrr_5,mean_ndcg_5,avg_query_us,analytics_events,stream_users_hll
+baseline,0.833,0.586,37.0,500,77
+lexical,1.0,0.626,195.5,500,77
+vector,1.0,0.907,173.83,500,77
+hybrid,1.0,0.859,174.83,500,77
+reranked,1.0,0.859,850.23,500,77

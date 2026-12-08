@@ -1,0 +1,207 @@
+================================================================================
+SMART MARKETPLACE SEARCH & REAL-TIME ANALYTICS SYSTEM (26CS5206E)
+COMPLETE RUN COMMANDS GUIDE (Python 3.8+ Standard Library Only)
+================================================================================
+
+0. PREREQUISITES
+----------------
+- Python 3.8+ installed (no pip packages required; uses Python standard library only).
+- Open PowerShell in the project root:
+  cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main"
+
+
+1. RUN EVERYTHING IN ONE COMMAND (ALL 36 SESSIONS + UNIT TESTS)
+--------------------------------------------------------------------------------
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main"
+python run_all_sessions.py
+
+(Runs Session 1's 30 unit tests + all 36 session benchmarks and saves all 36 CSVs into benchmarks\.)
+
+
+2. LAUNCH THE INTERACTIVE DASHBOARD UI
+--------------------------------------------------------------------------------
+Option A (Recommended - Local HTTP server so live CSVs are fetched):
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main"
+python -m http.server 8080
+
+Then open in Chrome / Edge:
+  http://localhost:8080/dashboard/
+
+Direct Pillar Views:
+  http://localhost:8080/dashboard/index.html?pillar=core
+  http://localhost:8080/dashboard/index.html?pillar=analytics
+  http://localhost:8080/dashboard/index.html?pillar=probabilistic
+  http://localhost:8080/dashboard/index.html?pillar=vector
+  http://localhost:8080/dashboard/index.html?pillar=streaming
+  http://localhost:8080/dashboard/index.html?pillar=production
+
+Option B (Open directly without a server):
+Invoke-Item "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\dashboard\index.html"
+
+
+3. RUN INDIVIDUAL SESSIONS & MILESTONES (CO1 - CO6)
+--------------------------------------------------------------------------------
+
+--- CO1: Module 1 (Sessions 1-6 | Milestone M1) ---
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO1\Session1"
+python test_session1.py
+python experiment.py
+python linear_search.py
+python correctness_oracle.py
+python block_simulation.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO1\Session2"
+python memory_layout.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO1\Session3"
+python doubling_buffer.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO1\Session4"
+python fingerprint.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO1\Session5"
+python profiler.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO1\Session6"
+python milestone_m1.py
+
+
+--- CO2: Module 2 (Sessions 7-12 | Milestone M2) ---
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO2\Session7"
+python range_structures.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO2\Session8"
+python persistent_bst.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO2\Session9"
+python suffix_array.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO2\Session10"
+python suffix_automaton.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO2\Session11"
+python category_tree.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO2\Session12"
+python mo_algorithm.py
+python experiment.py
+
+
+--- CO3: Module 3 (Sessions 13-18 | Milestone M3) ---
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO3\Session13"
+python bloom_filters.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO3\Session14"
+python hyperloglog.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO3\Session15"
+python count_min_sketch.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO3\Session16"
+python tdigest.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO3\Session17"
+python lsh_duplicates.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO3\Session18"
+python heavy_hitters.py
+python milestone_m3.py
+
+
+--- CO4: Module 4 (Sessions 19-24 | Milestone M4) ---
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO4\Session19"
+python exact_vector_search.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO4\Session20"
+python metrics_and_lsh.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO4\Session21"
+python tree_ann.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO4\Session22"
+python graph_ann.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO4\Session23"
+python ivf_pq.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO4\Session24"
+python vector_service.py
+python milestone_m4.py
+
+
+--- CO5: Module 5 (Sessions 25-30 | Milestone M5) ---
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO5\Session25"
+python stream_model.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO5\Session26"
+python windows_reservoir.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO5\Session27"
+python streaming_distinct.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO5\Session28"
+python stream_joins_sets.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO5\Session29"
+python online_drift.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO5\Session30"
+python milestone_m5.py
+
+
+--- CO6: Module 6 (Sessions 31-36 | Milestone M6) ---
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO6\Session31"
+python inverted_index.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO6\Session32"
+python bm25_search.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO6\Session33"
+python hybrid_rrf.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO6\Session34"
+python reranker_cache.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO6\Session35"
+python distributed_eval.py
+python experiment.py
+
+cd "d:\KLU DOCS\TRIMISTER-2\ALGORITHM\smart-market-place-main\CO6\Session36"
+python final_system.py
+python milestone_m6.py
+
+
+4. OUTPUT ARTIFACTS
+--------------------------------------------------------------------------------
+- Benchmark CSVs : benchmarks\session1_results.csv .. benchmarks\session36_m6_results.csv
+- UI Screenshots : screenshots\2601050037_CO1.jpg .. screenshots\2601050037_CO6.jpg
+- Web Dashboard  : dashboard\index.html
+================================================================================

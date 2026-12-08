@@ -1,0 +1,4 @@
+cms_epsilon,exact_join_size,sketch_join_size,join_rel_err_pct,exact_union,est_union,exact_inter,est_inter
+0.02,630912,653767,3.62,1600,1579.4,400,419.5
+0.01,630912,640489,1.52,1600,1579.4,400,419.5
+0.005,630912,632833,0.3,1600,1579.4,400,419.5

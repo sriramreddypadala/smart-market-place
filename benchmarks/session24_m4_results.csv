@@ -1,0 +1,4 @@
+filter_max_price,prefilter_results,postfilter_results,postfilter_recall_vs_pre,prefilter_us,postfilter_us
+60000,10,10,1.0,1377.9,6827.6
+35000,10,6,0.6,852.9,10544.3
+15000,10,0,0.0,450.0,6435.1

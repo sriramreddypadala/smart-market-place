@@ -1,0 +1,5 @@
+epsilon,delta,width,depth,memory_bytes,top_query_err,rare_query_err,mean_top50_err,eps_N_bound,one_sided_ok
+0.02,0.05,136,3,3264,8,3,8.84,200.02,True
+0.01,0.01,272,5,10880,0,0,0.8,100.01,True
+0.005,0.005,544,6,26112,0,0,0.0,50.01,True
+0.002,0.001,1360,7,76160,0,0,0.0,20.0,True

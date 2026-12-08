@@ -1,0 +1,4 @@
+cache_capacity,lru_faults,opt_faults,competitive_ratio,lru_hit_rate,drift_threshold,detection_delay_steps,false_alarms
+2,143,99,1.44,0.523,0.15,50,0
+3,62,39,1.59,0.793,0.25,15,0
+4,8,8,1.0,0.973,0.35,32,0

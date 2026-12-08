@@ -102,11 +102,13 @@ class PersistentBST:
             vs = set(); collect(root, vs)
             per_version.append(len(vs))
             total_seen |= vs
+        full_copy_nodes = sum(per_version)
         return {
             "versions": self.version + 1,
             "unique_nodes": len(total_seen),
             "total_nodes_created": self.node_count,
-            "sharing_ratio": round(1 - len(total_seen)/max(self.node_count,1), 3),
+            "full_copy_nodes": full_copy_nodes,
+            "sharing_ratio": round(1 - len(total_seen)/max(full_copy_nodes,1), 3),
             "nodes_per_version": per_version,
         }
 

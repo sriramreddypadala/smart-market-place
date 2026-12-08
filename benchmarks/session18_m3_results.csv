@@ -1,0 +1,5 @@
+k_counters,stream_len,threshold_N_over_k,mg_top5_recall,ss_top5_recall,mg_top1_err,ss_top1_err,exact_top1
+5,15000,3000.0,0.2,0.6,2523,0,Prod-1
+10,15000,1500.0,0.8,0.8,1016,0,Prod-1
+20,15000,750.0,1.0,1.0,383,0,Prod-1
+40,15000,375.0,1.0,1.0,136,0,Prod-1

@@ -1,0 +1,4 @@
+n,vocab_terms,build_us,query_us,skip_comps,raw_postings_bytes,vbyte_bytes,compression_ratio,codec_roundtrip_ok,skiplist_ok
+20,66,229.8,6.6,0,348,87,4.0,True,True
+100,107,396.4,71.6,99,1200,300,4.0,True,True
+1000,1007,3262.1,472.9,998,12000,3873,3.1,True,True

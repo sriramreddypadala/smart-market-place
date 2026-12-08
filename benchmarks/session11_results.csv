@@ -1,0 +1,5 @@
+query,hld_sum,naive_sum,agrees,hld_us,naive_us
+Gaming->Flagship,570,570,True,1.22,1.73
+Office->Budget,580,580,True,1.15,1.67
+Gaming->Office,400,400,True,0.73,1.51
+Laptops->Flagship,490,490,True,1.13,1.56

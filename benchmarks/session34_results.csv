@@ -1,0 +1,5 @@
+stage,latency_us,cache_hit,invalidation_ok
+Cold Stage-1 Hybrid (RRF),2514.6,False,True
+Cold Stage-2 Reranker,1680.6,False,True
+Cold End-to-End Total,4195.2,False,True
+Warm Version-Aware Cache,5.9,True,True

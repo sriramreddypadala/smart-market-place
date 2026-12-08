@@ -1,0 +1,5 @@
+experiment,exact_count,fm_estimate,hll_estimate,hll_rel_err_pct,active_buckets
+Lifetime Merge (A U B),2090,3148.6,2030.3,2.86,1
+Window60s(bucket=5s),55,-,54.4,1.05,13
+Window60s(bucket=10s),55,-,54.4,1.05,7
+Window60s(bucket=20s),55,-,54.4,1.05,4

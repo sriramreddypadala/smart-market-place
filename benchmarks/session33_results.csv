@@ -1,0 +1,4 @@
+k_rrf,lexical_mrr5,vector_mrr5,hybrid_rrf_mrr5,avg_query_us
+20,1.0,1.0,1.0,162.37
+60,1.0,1.0,1.0,140.25
+100,1.0,1.0,1.0,136.55

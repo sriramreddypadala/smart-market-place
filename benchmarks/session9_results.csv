@@ -1,0 +1,4 @@
+n,combined_chars,build_ms,query_us,matches_found,matches_oracle
+20,368,0.34,135.53,14,True
+100,2226,5.18,70.56,44,True
+300,6942,39.62,449.71,109,True

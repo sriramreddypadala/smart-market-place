@@ -1,0 +1,4 @@
+stemming,controlled_synonyms,fixture20_hits,top_hit_id,top_score,n1000_query_us,filters_respected
+False,False,10,12,3.187,285.42,True
+True,False,10,12,3.187,317.34,True
+True,True,10,12,5.927,318.45,True
